@@ -184,6 +184,6 @@ pytest -v
 
 ## 🎥 Demo Video
 
-> Add a link or embed your walkthrough demo video below (showing PDF upload/indexing, conceptual Q&A with PDF page citations, SymPy calculation, and out-of-scope refusal).
+> Add a link or embed your walkthrough demo video below (https://drive.google.com/file/d/1ZYrmKs_RRPhZrlreZHNwA81tVuVLVMBL/view?usp=drivesdk).
 
-- **Demo Video Link:** `[Add Loom / YouTube / Google Drive Demo Link Here]`
+- **Demo Video Link:** `[ demo video]`
