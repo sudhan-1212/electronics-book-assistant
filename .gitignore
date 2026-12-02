@@ -1,0 +1,48 @@
+# Textbook PDFs (MUST NOT be committed to GitHub)
+*.pdf
+*.PDF
+data/books/*.pdf
+data/books/**/*.pdf
+
+# Processed intermediate artifacts & embedding caches
+data/processed/*.json
+data/processed/*.jsonl
+data/processed/*.pkl
+data/processed/*.npy
+
+# Vector database & search indices
+vector_db/*.faiss
+vector_db/*.index
+vector_db/*.pkl
+vector_db/*.npy
+vector_db/*.json
+vector_db/cache/
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Logs & OS files
+logs/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+vector_db/*.npz
